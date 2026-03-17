@@ -1,0 +1,150 @@
+/* =====================================================
+   dark-theme.css — Dark theme styles
+   Password Shield JavaFX Application
+   ===================================================== */
+
+.root {
+    -fx-background-color: #0F172A;
+    -fx-text-fill: #F1F5F9;
+}
+
+.app-title { -fx-text-fill: #F1F5F9; }
+.section-label { -fx-text-fill: #D1D5DB; }
+.strength-label { -fx-text-fill: #F1F5F9; }
+.score-label { -fx-text-fill: #F1F5F9; }
+
+/* ---- Body Text ---- */
+.text-primary   { -fx-text-fill: #F1F5F9; }
+.text-secondary { -fx-text-fill: #CBD5E1; }
+.text-muted     { -fx-text-fill: #D1D5DB; }
+.text-success   { -fx-text-fill: #34D399; }
+.text-warning   { -fx-text-fill: #FBBF24; }
+.text-danger    { -fx-text-fill: #F87171; }
+.text-info      { -fx-text-fill: #60A5FA; }
+
+/* ---- Main Container ---- */
+.main-container {
+    -fx-background-color: #0F172A;
+}
+
+/* ---- Header ---- */
+.header-bar {
+    -fx-background-color: #1E293B;
+    -fx-border-color: transparent transparent #334155 transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 16 24 16 24;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 12, 0, 0, 3);
+}
+
+/* ---- Card ---- */
+.card {
+    -fx-background-color: #1E293B;
+    -fx-border-color: #334155;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 0, 3);
+}
+
+/* ---- Input Field ---- */
+.password-field-styled, .text-field-styled {
+    -fx-control-inner-background: #1E293B;
+    -fx-background-color: #1E293B;
+    -fx-text-fill: #F1F5F9;
+    -fx-border-color: #475569;
+    -fx-prompt-text-fill: #64748B;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0, 0, 1);
+}
+.password-field-styled:focused, .text-field-styled:focused {
+    -fx-border-color: #0EA5E9;
+    -fx-effect: dropshadow(gaussian, rgba(14,165,233,0.3), 8, 0, 0, 2);
+}
+
+/* ---- Input Border by Strength ---- */
+.input-weak   { -fx-border-color: #F87171; -fx-effect: dropshadow(gaussian, rgba(248,113,113,0.25), 6, 0, 0, 1); }
+.input-fair   { -fx-border-color: #FB923C; -fx-effect: dropshadow(gaussian, rgba(251,146,60,0.25), 6, 0, 0, 1); }
+.input-good   { -fx-border-color: #A3E635; -fx-effect: dropshadow(gaussian, rgba(163,230,53,0.25), 6, 0, 0, 1); }
+.input-strong { -fx-border-color: #34D399; -fx-effect: dropshadow(gaussian, rgba(52,211,153,0.3), 8, 0, 0, 2); }
+
+/* ---- Criteria ---- */
+.criteria-item-met   { -fx-background-color: rgba(52,211,153,0.08); }
+.criteria-item-unmet { -fx-background-color: rgba(255,255,255,0.03); }
+.criteria-item-met .criteria-label   { -fx-text-fill: #CBD5E1; }
+.criteria-item-unmet .criteria-label { -fx-text-fill: #94A3B8; }
+
+/* ---- Metric Cards ---- */
+.metric-card {
+    -fx-background-color: #1E293B;
+    -fx-border-color: #334155;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 8, 0, 0, 2);
+}
+
+/* ---- Generator Panel ---- */
+.generator-panel {
+    -fx-background-color: #1E293B;
+    -fx-border-color: #334155;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 6, 0, 0, 1);
+}
+
+/* ---- Separators ---- */
+.styled-separator { -fx-border-color: transparent transparent #334155 transparent; }
+
+/* ---- Strength Meter Track ---- */
+.strength-meter-track { -fx-background-color: #334155; }
+
+/* ---- Buttons override for dark ---- */
+.btn-secondary {
+    -fx-border-color: #0EA5E9;
+    -fx-text-fill: #0EA5E9;
+}
+.btn-secondary:hover { -fx-background-color: rgba(14,165,233,0.1); }
+
+/* ---- CheckBox ---- */
+.check-box .box {
+    -fx-background-color: #1E293B;
+    -fx-border-color: #475569;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+}
+.check-box:selected .box {
+    -fx-background-color: #0EA5E9;
+    -fx-border-color: #0EA5E9;
+}
+.check-box .mark { -fx-background-color: white; }
+.check-box .text { -fx-text-fill: #CBD5E1; -fx-font-size: 12px; }
+
+/* ---- Scroll Pane ---- */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: #0F172A;
+}
+.scroll-pane .viewport { -fx-background-color: transparent; }
+.scroll-bar:vertical .track { -fx-background-color: #1E293B; }
+.scroll-bar:vertical .thumb { -fx-background-color: #475569; -fx-background-radius: 4; }
+
+/* ---- Tooltips ---- */
+.tooltip {
+    -fx-background-color: #F8FAFC;
+    -fx-text-fill: #0F172A;
+    -fx-background-radius: 6;
+    -fx-padding: 6 10 6 10;
+    -fx-font-size: 11px;
+}
+
+/* ---- Tip Card override ---- */
+.tip-card {
+    -fx-background-color: rgba(14,165,233,0.08);
+    -fx-border-color: #0EA5E9;
+}
+
+/* ---- Warning Banner override ---- */
+.warning-banner {
+    -fx-background-color: rgba(251,191,36,0.1);
+    -fx-border-color: #FBBF24;
+}
+.danger-banner {
+    -fx-background-color: rgba(248,113,113,0.1);
+    -fx-border-color: #F87171;
+}
+
+/* ---- Slider ---- */
+.slider .track       { -fx-background-color: #334155; }
+.slider .thumb       { -fx-background-color: #0EA5E9; }
+.slider .filled-track { -fx-background-color: #0EA5E9; }

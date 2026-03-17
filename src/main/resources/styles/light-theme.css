@@ -1,0 +1,123 @@
+/* =====================================================
+   light-theme.css — Light theme styles
+   Password Shield JavaFX Application
+   ===================================================== */
+
+.root {
+    -fx-background-color: #F8FAFC;
+    -fx-text-fill: #0F172A;
+}
+
+.app-title { -fx-text-fill: #0F172A; }
+.section-label { -fx-text-fill: #6B7280; }
+.strength-label { -fx-text-fill: #1F2937; }
+.score-label { -fx-text-fill: #0F172A; }
+
+/* ---- Body Text ---- */
+.text-primary   { -fx-text-fill: #0F172A; }
+.text-secondary { -fx-text-fill: #374151; }
+.text-muted     { -fx-text-fill: #6B7280; }
+.text-success   { -fx-text-fill: #10B981; }
+.text-warning   { -fx-text-fill: #F59E0B; }
+.text-danger    { -fx-text-fill: #EF4444; }
+.text-info      { -fx-text-fill: #0066CC; }
+
+/* ---- Main Container ---- */
+.main-container {
+    -fx-background-color: #F8FAFC;
+}
+
+/* ---- Header ---- */
+.header-bar {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent transparent #E5E7EB transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 16 24 16 24;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 12, 0, 0, 2);
+}
+
+/* ---- Card ---- */
+.card {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E5E7EB;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 8, 0, 0, 2);
+}
+
+/* ---- Input Field ---- */
+.password-field-styled, .text-field-styled {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #0F172A;
+    -fx-border-color: #D1D5DB;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 4, 0, 0, 1);
+}
+.password-field-styled:focused, .text-field-styled:focused {
+    -fx-border-color: #0066CC;
+    -fx-effect: dropshadow(gaussian, rgba(0,102,204,0.25), 8, 0, 0, 2);
+}
+
+/* ---- Input Border by Strength ---- */
+.input-weak   { -fx-border-color: #EF4444; -fx-effect: dropshadow(gaussian, rgba(239,68,68,0.2), 6, 0, 0, 1); }
+.input-fair   { -fx-border-color: #F97316; -fx-effect: dropshadow(gaussian, rgba(249,115,22,0.2), 6, 0, 0, 1); }
+.input-good   { -fx-border-color: #84CC16; -fx-effect: dropshadow(gaussian, rgba(132,204,22,0.2), 6, 0, 0, 1); }
+.input-strong { -fx-border-color: #10B981; -fx-effect: dropshadow(gaussian, rgba(16,185,129,0.2), 6, 0, 0, 1); }
+
+/* ---- Criteria ---- */
+.criteria-item-met   { -fx-background-color: rgba(16,185,129,0.07); }
+.criteria-item-unmet { -fx-background-color: #F9FAFB; }
+
+/* ---- Metric Cards ---- */
+.metric-card {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E5E7EB;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 6, 0, 0, 1);
+}
+
+/* ---- Generator Panel ---- */
+.generator-panel {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E5E7EB;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.04), 6, 0, 0, 1);
+}
+
+/* ---- Separators ---- */
+.styled-separator { -fx-border-color: transparent transparent #E5E7EB transparent; }
+
+/* ---- Strength Meter Track ---- */
+.strength-meter-track { -fx-background-color: #E5E7EB; }
+
+/* ---- CheckBox ---- */
+.check-box .box {
+    -fx-background-color: #F9FAFB;
+    -fx-border-color: #D1D5DB;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+}
+.check-box:selected .box {
+    -fx-background-color: #0066CC;
+    -fx-border-color: #0066CC;
+}
+.check-box .mark { -fx-background-color: white; }
+.check-box .text { -fx-text-fill: #374151; -fx-font-size: 12px; }
+
+/* ---- Scroll Pane ---- */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: #F8FAFC;
+}
+.scroll-pane .viewport { -fx-background-color: transparent; }
+.scroll-bar:vertical .track { -fx-background-color: #F1F5F9; }
+.scroll-bar:vertical .thumb { -fx-background-color: #CBD5E1; -fx-background-radius: 4; }
+
+/* ---- Tooltips ---- */
+.tooltip {
+    -fx-background-color: #1F2937;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-padding: 6 10 6 10;
+    -fx-font-size: 11px;
+}
+
+/* ---- Slider track / thumb override ---- */
+.slider .track     { -fx-background-color: #E5E7EB; }
+.slider .thumb     { -fx-background-color: #0066CC; }
+.slider .filled-track { -fx-background-color: #0066CC; }

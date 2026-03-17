@@ -1,0 +1,20 @@
+passwordPolicy:
+  minLength: 8
+  requireUppercase: true
+  requireLowercase: true
+  requireDigits: true
+  requireSpecial: true
+  maxConsecutiveIdentical: 3
+  forbiddenPatterns:
+    - "password"
+    - "admin"
+    - "qwerty"
+    - "letmein"
+    - "welcome"
+    - "monkey"
+    - "dragon"
+    - "master"
+  customRules:
+    - noRepeatingChars
+    - noSequentialNumbers
+    - noKeyboardWalks

@@ -1,0 +1,274 @@
+/* =====================================================
+   components.css — Shared component styles
+   Password Shield JavaFX Application
+   ===================================================== */
+
+/* ---- Root Variables ---- */
+.root {
+    -fx-font-family: "System";
+    -fx-font-size: 13px;
+}
+
+/* ---- Password Input Field ---- */
+.password-field-styled, .text-field-styled {
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-border-width: 2;
+    -fx-padding: 14 50 14 18;
+    -fx-font-size: 15px;
+    -fx-font-family: "Monospaced";
+    -fx-prompt-text-fill: derive(-fx-text-fill, 40%);
+}
+
+/* ---- Strength Meter Track ---- */
+.strength-meter-track {
+    -fx-background-color: #374151;
+    -fx-background-radius: 6;
+    -fx-min-height: 10;
+    -fx-max-height: 10;
+    -fx-pref-height: 10;
+}
+
+/* ---- Strength Meter Fill States ---- */
+.strength-fill-weak {
+    -fx-background-color: linear-gradient(to right, #EF4444, #F97316);
+    -fx-background-radius: 6;
+    -fx-effect: dropshadow(gaussian, rgba(239,68,68,0.4), 6, 0, 0, 1);
+}
+.strength-fill-fair {
+    -fx-background-color: linear-gradient(to right, #F97316, #FBBF24);
+    -fx-background-radius: 6;
+    -fx-effect: dropshadow(gaussian, rgba(249,115,22,0.4), 6, 0, 0, 1);
+}
+.strength-fill-good {
+    -fx-background-color: linear-gradient(to right, #FBBF24, #84CC16);
+    -fx-background-radius: 6;
+    -fx-effect: dropshadow(gaussian, rgba(132,204,22,0.4), 6, 0, 0, 1);
+}
+.strength-fill-strong {
+    -fx-background-color: linear-gradient(to right, #84CC16, #10B981);
+    -fx-background-radius: 6;
+    -fx-effect: dropshadow(gaussian, rgba(16,185,129,0.6), 10, 0, 0, 2);
+}
+
+/* ---- Cards ---- */
+.card {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-padding: 16;
+}
+
+/* ---- Criteria Items ---- */
+.criteria-item {
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 10 14 10 14;
+    -fx-cursor: default;
+}
+.criteria-item-met {
+    -fx-border-color: #10B981;
+    -fx-background-color: rgba(16,185,129,0.08);
+}
+.criteria-item-unmet {
+    -fx-border-color: #475569;
+    -fx-background-color: transparent;
+}
+.criteria-item-partial {
+    -fx-border-color: #F59E0B;
+    -fx-background-color: rgba(245,158,11,0.08);
+}
+
+/* ---- Primary Button ---- */
+.btn-primary {
+    -fx-background-color: linear-gradient(to right, #0066CC, #0EA5E9);
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 16 10 16;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 6, 0, 0, 2);
+    -fx-cursor: hand;
+}
+.btn-primary:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,102,204,0.45), 12, 0, 0, 4);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+.btn-primary:pressed {
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 3, 0, 0, 1);
+}
+.btn-primary:disabled {
+    -fx-opacity: 0.5;
+    -fx-cursor: default;
+}
+
+/* ---- Secondary Button ---- */
+.btn-secondary {
+    -fx-background-color: transparent;
+    -fx-border-color: #0066CC;
+    -fx-border-width: 1.5;
+    -fx-text-fill: #0066CC;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 16 10 16;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-cursor: hand;
+}
+.btn-secondary:hover {
+    -fx-background-color: rgba(0,102,204,0.08);
+}
+.btn-secondary:pressed {
+    -fx-background-color: rgba(0,102,204,0.15);
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+.btn-secondary.copied {
+    -fx-border-color: #10B981;
+    -fx-text-fill: #10B981;
+    -fx-background-color: rgba(16,185,129,0.08);
+}
+
+/* ---- Icon Buttons ---- */
+.btn-icon {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-cursor: hand;
+    -fx-padding: 6;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+}
+.btn-icon:hover {
+    -fx-background-color: rgba(107,114,128,0.15);
+}
+.btn-icon:pressed {
+    -fx-background-color: rgba(107,114,128,0.25);
+}
+
+/* ---- Warning Banner ---- */
+.warning-banner {
+    -fx-background-color: rgba(245,158,11,0.12);
+    -fx-border-color: #F59E0B;
+    -fx-border-width: 2;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 12 16 12 16;
+}
+
+/* ---- Info Banner (Common Password) ---- */
+.danger-banner {
+    -fx-background-color: rgba(239,68,68,0.10);
+    -fx-border-color: #EF4444;
+    -fx-border-width: 2;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 12 16 12 16;
+}
+
+/* ---- Tip Card ---- */
+.tip-card {
+    -fx-background-color: rgba(0,102,204,0.07);
+    -fx-border-color: #0066CC;
+    -fx-border-width: 0 0 0 4;
+    -fx-background-radius: 0 8 8 0;
+    -fx-border-radius: 0 8 8 0;
+    -fx-padding: 10 14 10 14;
+}
+
+/* ---- Section Label ---- */
+.section-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-transform: uppercase;
+    -fx-letter-spacing: 0.5;
+}
+
+/* ---- Score Large Label ---- */
+.score-label {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+/* ---- Strength Label ---- */
+.strength-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* ---- App Title ---- */
+.app-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+/* ---- Separator ---- */
+.styled-separator {
+    -fx-border-color: transparent transparent #E5E7EB transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 0 0 8 0;
+}
+
+/* ---- Metric Cards ---- */
+.metric-card {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-padding: 14;
+    -fx-pref-width: 200;
+}
+
+/* ---- Toggle Button for Password Show/Hide ---- */
+.eye-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-cursor: hand;
+    -fx-padding: 4 8 4 8;
+    -fx-font-size: 18px;
+}
+.eye-button:hover {
+    -fx-background-color: rgba(107,114,128,0.1);
+    -fx-background-radius: 6;
+}
+
+/* ---- Generator Panel ---- */
+.generator-panel {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-padding: 16;
+}
+
+/* ---- Slider ---- */
+.slider .track {
+    -fx-background-color: #374151;
+    -fx-background-radius: 4;
+}
+.slider .thumb {
+    -fx-background-color: #0066CC;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,102,204,0.4), 8, 0, 0, 0);
+}
+
+/* ---- Dark Mode Toggle ---- */
+.theme-toggle-on {
+    -fx-background-color: #0066CC;
+    -fx-background-radius: 14;
+    -fx-padding: 3;
+    -fx-cursor: hand;
+}
+.theme-toggle-off {
+    -fx-background-color: #D1D5DB;
+    -fx-background-radius: 14;
+    -fx-padding: 3;
+    -fx-cursor: hand;
+}
+.toggle-knob {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0, 0, 1);
+}
